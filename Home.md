@@ -2,7 +2,7 @@
 
 ## Introduction
 
-<img src="https://github.com/echopen-foundation/elab_phantom/blob/main/docs/img/step_25.jpg" alt="Project picture" style="zoom:30%;" />
+<img src="../blob/main/docs/img/step_25.jpg" alt="Project picture" style="zoom:30%;" />
 
 | Completion date | 2020-08-31 |
 | :---------------------- | ------------------------------------------------------ |
