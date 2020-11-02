@@ -7,5 +7,5 @@
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_25.jpg" alt="step_25" style="zoom:25%;" /> | It is recommended to store it in a cool place for a good conservation. |
 
 
-| [<< Targets](Targets assembly) | [Use >>](Use) |
+| [<< Targets assembly](Targets) | [Use >>](Use) |
 | --- | ---- |
