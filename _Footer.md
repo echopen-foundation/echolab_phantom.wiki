@@ -1,1 +1,1 @@
-[An echʘpen Foundation project](http://www.echopen.org) - [echʘlab Phantom source files](https://github.com/echopen-foundation/echolab-phantom)  -  [Other echʘlab projects](https://github.com/echopen-foundation)
+►[Project source files](https://github.com/echopen-foundation/echolab-phantom)    ►[Other echʘlab projects](https://github.com/echopen-foundation)    ►[An echʘpen Foundation project](http://www.echopen.org)
