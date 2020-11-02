@@ -1,8 +1,6 @@
 # echʘlab Phantom
 
-## Introduction
-
-<img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_25.jpg" alt="Project picture" style="zoom:30%;" />
+<p align="center"><img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_25.jpg" alt="Project picture" width="30%" /></p>
 
 | Completion date | 2020-08-31 |
 | :---------------------- | ------------------------------------------------------ |
@@ -19,4 +17,8 @@ This phantom is largely inspired by the work presented in the document [Agar ult
 ## Design choices
 
 We will only use common, extremly easy to use materials here. It is a phantom that can be stored for several months in the refrigerator.
+
+---
+| []() | [Nomenclature >>](Nomenclature) |
+| --- | ---- |
 
