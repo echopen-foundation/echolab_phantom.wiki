@@ -1,3 +1,5 @@
+# Casting Agar-agar
+
 |                                                       |  |
 | -----------------------------------------------------------: | --------------------- |
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_23.jpg" alt="step_23" style="zoom:25%;" /> | Prepare 2 l of 2-3% agar-agar by stirring gently and heating to 60°C, always to avoid bules<br />Put 2 sterilizing tablet for baby bottles<br />It may be interesting to try to remove the bules under vacuum, for example. |
@@ -5,3 +7,5 @@
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_25.jpg" alt="step_25" style="zoom:25%;" /> | It is recommended to store it in a cool place for a good conservation. |
 
 
+| [<< Targets](Targets assembly) | [Use >>](Use) |
+| --- | ---- |
