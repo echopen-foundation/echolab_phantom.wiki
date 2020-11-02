@@ -37,6 +37,6 @@
 
 
 ---
-| [<< Home](Home) | [Targets assembly >>](Targets) |
+| [<< Nomenclature](Nomenclature) | [Casting Agar-agar >>](Casting) |
 | --- | ---- |
 
