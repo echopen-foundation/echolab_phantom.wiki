@@ -1,4 +1,4 @@
-# echOpen Lab Phantom
+# echʘlab Phantom
 
 ## Introduction
 
