@@ -1,4 +1,4 @@
-## Assembly
+# Targets assembly
 
 | List of tools needed          | Remark |
 | ----------------------------- | ------ |
@@ -35,4 +35,8 @@
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_21.jpg" alt="step_21" style="zoom:25%;" /> | ... be placed in the plastic box. |
 | Take a final shot of the content for comparison with what you see on the ultrasound scan.. |<img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_22.jpg" alt="step_22" style="zoom:25%;" />  |
 
+
+---
+| [<< Home](Home) | [Targets assembly >>](Targets) |
+| --- | ---- |
 
