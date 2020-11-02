@@ -18,5 +18,5 @@
 
 ---
 | [<< Home](Home) | [Targets assembly >>](Targets) |
-| --- | ---- |
+| --- | --- |
 

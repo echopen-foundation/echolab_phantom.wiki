@@ -20,7 +20,4 @@ Links
 * [Other echʘlab projects](https://github.com/echopen-foundation)
 * [echʘpen Foundation web site](http://www.echopen.org/)
 
-
-
-
 ---

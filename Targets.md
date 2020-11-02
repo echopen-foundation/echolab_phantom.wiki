@@ -10,8 +10,8 @@
 
 *Explain where to find specific tools*
 
-|                                                       |  |
-| -----------------------------------------------------------: | --------------------- |
+|      |     |
+| ---: | --- |
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_01.jpg" alt="step_01" style="zoom:25%;" /> | Prepare the syringes in which you are going to mold the inserts by sealing them and keeping them vertical.<br />Prepare a small quantity of 3% agar-agar diluted in water into which you incorporate 5% cornstarch.<br />Add a sterilizing tablet for baby bottles<br />Heat gently to 60°C to dissolve the agar-agar completely.<br />Be careful to mix gently and do not boil to avoid bubbles. |
 | Pour the mixture into the syringes.<br />Delay cooling to room temperature.<br />To remove the inserts from the mold, simply inject compressed air with a second syringe. |<img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_02.jpg" alt="step_02" style="zoom:25%;" />  |
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_03.jpg" alt="step_03" style="zoom:25%;" /> | Store the inserts in the refrigerator until ready to use. |
@@ -38,5 +38,5 @@
 
 ---
 | [<< Nomenclature](Nomenclature) | [Casting Agar-agar >>](Casting) |
-| --- | ---- |
+| --- | --- |
 
