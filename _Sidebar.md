@@ -1,6 +1,6 @@
 ---
 
-![](/echopen-foundation/elab_phantom/blob/main/echopen-foundation_logo.png)
+[![](/echopen-foundation/elab_phantom/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
 
 ---
 
