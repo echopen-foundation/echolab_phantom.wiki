@@ -1,4 +1,4 @@
-## Use
+# Use
 
 |                                                       |  |
 | -----------------------------------------------------------: | --------------------- |
@@ -8,3 +8,5 @@
 | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_28.jpg" alt="step_28" style="zoom:25%;" />    |  |
 | After use, clean the surface of the phantom with water, close the lid and store it in the refrigerator. It will keep for several months. | <img src="/echopen-foundation/elab_phantom/blob/main/docs/img/step_25.jpg" alt="step_25" style="zoom:25%;" />|
 
+| [<< Casting](Casting) | [Fails >>](Fails) |
+| --- | ---- |
