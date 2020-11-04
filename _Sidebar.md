@@ -1,10 +1,10 @@
 ---
 
-[![](/echopen-foundation/elab_phantom/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
+[![](/echopen-foundation/echolab_phantom/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
 
 ---
 
-<p align="center"><img src="/echopen-foundation/elab_phantom/blob/main/look@me.jpg" width="30%"/></p>
+<p align="center"><img src="/echopen-foundation/echolab_phantom/blob/main/look@me.jpg" width="30%"/></p>
 
 # echʘlab Phantom
 
@@ -16,7 +16,7 @@
 * [Fails](Fails)
 
 Links
-* [Project source files](https://github.com/echopen-foundation/echolab-phantom)
+* [Project source files](https://github.com/echopen-foundation/echolab_phantom)
 * [Other echʘlab projects](https://github.com/echopen-foundation)
 * [echʘpen Foundation web site](http://www.echopen.org/)
 
