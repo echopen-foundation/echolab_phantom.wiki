@@ -15,9 +15,9 @@
 * [Use](Use)
 * [Fails](Fails)
 
-Links
+### Links
 * [Project source files](https://github.com/echopen-foundation/echolab_phantom)
-* [Other echʘlab projects](https://github.com/echopen-foundation)
+* [Other echʘlab projects](https://github.com/echopen-foundation/echolab_home/wiki)
 * [echʘpen Foundation web site](http://www.echopen.org/)
 
 ---
